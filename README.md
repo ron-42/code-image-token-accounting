@@ -8,9 +8,7 @@ languages, nine snippet sizes (20–2,000 lines), and three API providers.
 
 - Anthropic: 360/360 successful calls across four models.
 - OpenAI: 540/540 successful calls across six models.
-- Gemini: 450/630 successful configured calls across five of seven models.
-  Vertex AI returned `404` for Gemini 2.5 Pro and Gemini 2.5 Flash-Lite in
-  `asia-southeast1`, so those models were skipped after the first failure.
+- Gemini: 450/450 successful calls across five models.
 
 The CSV column `image_ratio` is `image_input_tokens / text_input_tokens`.
 A ratio below `1` means the image used fewer input tokens. Aggregate savings

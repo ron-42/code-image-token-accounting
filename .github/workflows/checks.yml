@@ -1,0 +1,33 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: uv venv
+      - run: uv pip sync requirements.txt
+      - run: npm ci
+      - run: uvx ruff check config.py scripts
+      - run: uvx ruff format --check config.py scripts
+      - run: .venv/bin/python -m compileall -q config.py scripts
+      - run: .venv/bin/python scripts/check_results.py
+      - run: .venv/bin/python scripts/run_token_measurement.py --self-check
+      - run: .venv/bin/python scripts/run_openai_token_measurement.py --self-check
+      - run: .venv/bin/python scripts/run_gemini_token_measurement.py --self-check
+      - run: .venv/bin/python scripts/run_fidelity_study.py --self-check
+      - run: node --check scripts/render.js
+      - run: npm audit --omit=dev
+      - run: uvx pip-audit -r requirements.txt

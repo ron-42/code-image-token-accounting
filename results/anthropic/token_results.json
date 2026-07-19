@@ -1,0 +1,3242 @@
+[
+  {
+    "language": "python",
+    "line_count": 20,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 191,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 20,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 134,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 20,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 267,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 20,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 20,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 267,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 20,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 20,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 267,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 20,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 50,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 319,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 50,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 134,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 50,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 430,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 50,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 50,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 430,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 50,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 50,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 430,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 50,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 100,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 714,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 100,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 190,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 100,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1012,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 100,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 191,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 100,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1012,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 100,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 191,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 100,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1012,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 100,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 191,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 200,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1730,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 200,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 358,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 200,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2274,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 200,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 359,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 200,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2274,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 200,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 359,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 200,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2274,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 200,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 359,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 400,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 3493,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 400,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 638,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 400,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 4514,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 400,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 639,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 400,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 4514,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 400,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 639,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 400,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 4514,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 400,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 639,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 800,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 7279,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 800,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1254,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 800,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 9338,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 800,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1255,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 800,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 9338,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 800,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1255,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 800,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 9338,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 800,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1255,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1200,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 11430,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1200,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1985,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1200,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 14638,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1200,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1986,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1200,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 14638,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1200,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1986,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1200,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 14638,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1200,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1986,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1600,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 15474,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1600,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2657,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1600,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 19920,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1600,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2658,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1600,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 19920,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1600,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2658,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1600,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 19920,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 1600,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2658,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 2000,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 19497,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 2000,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3332,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 2000,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 25178,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 2000,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3333,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 2000,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 25178,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 2000,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3333,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 2000,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 25178,
+    "output_tokens": 1
+  },
+  {
+    "language": "python",
+    "line_count": 2000,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3333,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 20,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 221,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 20,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 134,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 20,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 302,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 20,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 20,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 302,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 20,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 20,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 302,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 20,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 50,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 603,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 50,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 134,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 50,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 897,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 50,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 50,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 897,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 50,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 50,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 897,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 50,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 100,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1187,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 100,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 246,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 100,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1785,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 100,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 247,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 100,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1785,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 100,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 247,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 100,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1785,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 100,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 247,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 200,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2556,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 200,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 414,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 200,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 3610,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 200,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 415,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 200,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 3610,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 200,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 415,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 200,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 3610,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 200,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 415,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 400,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 7314,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 400,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 918,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 400,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 9503,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 400,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 919,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 400,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 9503,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 400,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 919,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 400,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 9503,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 400,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 919,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 800,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 11007,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 800,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1537,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 800,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 13997,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 800,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1538,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 800,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 13997,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 800,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1538,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 800,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 13997,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 800,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1538,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1200,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 14571,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1200,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2153,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1200,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 18360,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1200,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2154,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1200,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 18360,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1200,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2154,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1200,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 18360,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1200,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2154,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1600,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 18311,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1600,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2769,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1600,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 23197,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1600,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2770,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1600,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 23197,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1600,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2770,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1600,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 23197,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 1600,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2770,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 2000,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 22478,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 2000,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3388,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 2000,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 28939,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 2000,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3389,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 2000,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 28939,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 2000,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3389,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 2000,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 28939,
+    "output_tokens": 1
+  },
+  {
+    "language": "javascript",
+    "line_count": 2000,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3389,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 20,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 414,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 20,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 134,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 20,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 543,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 20,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 20,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 543,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 20,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 20,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 543,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 20,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 50,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 868,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 50,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 190,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 50,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1171,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 50,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 191,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 50,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1171,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 50,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 191,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 50,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1171,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 50,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 191,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 100,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1492,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 100,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 246,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 100,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2003,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 100,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 247,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 100,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2003,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 100,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 247,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 100,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2003,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 100,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 247,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 200,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2748,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 200,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 470,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 200,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 3566,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 200,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 471,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 200,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 3566,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 200,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 471,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 200,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 3566,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 200,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 471,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 400,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 5422,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 400,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 806,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 400,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 6892,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 400,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 807,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 400,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 6892,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 400,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 807,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 400,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 6892,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 400,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 807,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 800,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 10659,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 800,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1537,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 800,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 13427,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 800,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1538,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 800,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 13427,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 800,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1538,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 800,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 13427,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 800,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1538,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1200,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 15967,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1200,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2265,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1200,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 20013,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1200,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2266,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1200,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 20013,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1200,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2266,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1200,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 20013,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1200,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2266,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1600,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 21207,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1600,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3052,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1600,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 26637,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1600,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3053,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1600,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 26637,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1600,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3053,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1600,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 26637,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 1600,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3053,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 2000,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 26129,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 2000,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3724,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 2000,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 32863,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 2000,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3725,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 2000,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 32863,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 2000,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3725,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 2000,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 32863,
+    "output_tokens": 1
+  },
+  {
+    "language": "rust",
+    "line_count": 2000,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3725,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 20,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 149,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 20,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 78,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 20,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 184,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 20,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 79,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 20,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 184,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 20,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 79,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 20,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 184,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 20,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 79,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 50,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 394,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 50,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 134,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 50,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 508,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 50,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 50,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 508,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 50,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 50,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 508,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 50,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 100,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 971,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 100,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 246,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 100,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1322,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 100,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 247,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 100,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1322,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 100,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 247,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 100,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1322,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 100,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 247,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 200,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2189,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 200,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 470,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 200,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2968,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 200,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 471,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 200,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2968,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 200,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 471,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 200,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2968,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 200,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 471,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 400,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 4168,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 400,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 806,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 400,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 5556,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 400,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 807,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 400,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 5556,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 400,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 807,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 400,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 5556,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 400,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 807,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 800,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 8326,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 800,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1593,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 800,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 10990,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 800,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1594,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 800,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 10990,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 800,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1594,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 800,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 10990,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 800,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1594,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1200,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 12130,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1200,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2209,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1200,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 16051,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1200,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2210,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1200,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 16051,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1200,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2210,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1200,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 16051,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1200,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2210,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1600,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 16554,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1600,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2937,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1600,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 21735,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1600,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2938,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1600,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 21735,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1600,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2938,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1600,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 21735,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 1600,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2938,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 2000,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 20759,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 2000,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3724,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 2000,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 27113,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 2000,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3725,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 2000,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 27113,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 2000,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3725,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 2000,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 27113,
+    "output_tokens": 1
+  },
+  {
+    "language": "go",
+    "line_count": 2000,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3725,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 20,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 267,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 20,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 134,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 20,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 363,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 20,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 20,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 363,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 20,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 20,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 363,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 20,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 135,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 50,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 772,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 50,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 190,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 50,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1030,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 50,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 191,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 50,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1030,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 50,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 191,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 50,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1030,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 50,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 191,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 100,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1372,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 100,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 302,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 100,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1847,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 100,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 303,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 100,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1847,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 100,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 303,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 100,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 1847,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 100,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 303,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 200,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 2465,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 200,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 526,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 200,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 3358,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 200,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 527,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 200,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 3358,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 200,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 527,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 200,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 3358,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 200,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 527,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 400,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 4335,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 400,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 806,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 400,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 5912,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 400,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 807,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 400,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 5912,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 400,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 807,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 400,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 5912,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 400,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 807,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 800,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 8248,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 800,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1422,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 800,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 11188,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 800,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1423,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 800,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 11188,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 800,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1423,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 800,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 11188,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 800,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1423,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1200,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 11303,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1200,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1929,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1200,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 15261,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1200,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1930,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1200,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 15261,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1200,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1930,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1200,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 15261,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1200,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 1930,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1600,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 14211,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1600,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2377,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1600,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 19089,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1600,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2378,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1600,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 19089,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1600,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2378,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1600,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 19089,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 1600,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 2378,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 2000,
+    "model": "claude-haiku-4-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 18255,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 2000,
+    "model": "claude-haiku-4-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3052,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 2000,
+    "model": "claude-sonnet-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 24480,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 2000,
+    "model": "claude-sonnet-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3053,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 2000,
+    "model": "claude-opus-4-8",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 24480,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 2000,
+    "model": "claude-opus-4-8",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3053,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 2000,
+    "model": "claude-fable-5",
+    "mode": "text",
+    "status": "ok",
+    "input_tokens": 24480,
+    "output_tokens": 1
+  },
+  {
+    "language": "java",
+    "line_count": 2000,
+    "model": "claude-fable-5",
+    "mode": "image",
+    "status": "ok",
+    "input_tokens": 3053,
+    "output_tokens": 1
+  }
+]

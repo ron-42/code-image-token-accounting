@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "ai-research-writing-skill": {
+      "source": "jin-s13/ai-research-writing-skill",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "bc698bcfbb30b8ffe13128c6ea29c6bd427c58dc0afe8376788db3497ae749f0"
+    }
+  }
+}

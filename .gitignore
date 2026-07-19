@@ -1,0 +1,14 @@
+.venv/
+node_modules/
+__pycache__/
+.ruff_cache/
+.DS_Store
+.cursor/
+.agents/
+.env
+*.tmp
+corpus/
+renders/
+fidelity/corpus/
+fidelity/renders*/
+paper/
